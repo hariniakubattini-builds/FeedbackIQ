@@ -1,0 +1,17 @@
+feedback_id,customer_id,feedback_text,date,source,product
+FB-1001,CUST-301,"Slow delivery: package arrived 5 days late with no tracking updates.",2026-11-18,Support Tickets,Logistics
+FB-1002,CUST-302,"Login keeps looping on Safari SSO without showing an error message.",2026-11-20,Support Tickets,Auth
+FB-1003,CUST-303,"Love the executive dashboard charts and quick CSV export!",2026-11-22,Customer Surveys,Analytics
+FB-1004,CUST-304,"Poor customer support: waited 48 hours for a billing ticket response.",2026-11-25,Customer Surveys,Support
+FB-1005,CUST-305,"Payment failed on checkout even though my bank approved the charge.",2026-11-28,Support Tickets,Billing
+FB-1006,CUST-306,"Great product quality overall, saved our product ops team hours every week.",2026-11-30,App Reviews,Reporting
+FB-1007,CUST-307,"App performance feels sluggish when previewing CSV files over 3000 rows.",2026-12-02,App Reviews,Performance
+FB-1008,CUST-308,"Slow delivery on express tier—courier tracking stayed stuck for 3 days.",2026-12-04,Website Feedback,Logistics
+FB-1009,CUST-309,"Stripe payment timed out twice when renewing our annual team plan.",2026-12-07,Support Tickets,Billing
+FB-1010,CUST-310,"Happy that SSO login on Safari works smoothly after the latest update.",2026-12-09,Customer Surveys,Auth
+FB-1011,CUST-311,"Dashboard takes 8+ seconds to load when switching to 90-day filters.",2026-12-11,App Reviews,Performance
+FB-1012,CUST-312,"Payment gateway failed with 3DS verification error on mobile Safari.",2026-12-13,Website Feedback,Billing
+FB-1013,CUST-313,"Best customer feedback platform we have tried this year, super clean UI.",2026-12-15,Customer Surveys,Analytics
+FB-1014,CUST-314,"Poor customer support chatbot couldn't escalate a refund request properly.",2026-12-16,Support Tickets,Support
+FB-1015,CUST-315,"Payment retry button is unresponsive after a declined card error.",2026-12-17,Website Feedback,Billing
+FB-1016,CUST-316,"Fast support response today—my billing question was resolved in 10 minutes!",2026-12-18,Customer Surveys,Support
